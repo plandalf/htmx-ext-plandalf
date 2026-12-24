@@ -1,0 +1,28 @@
+{
+  "name": "htmx-ext-plandalf",
+  "version": "1.0.0",
+  "description": "Restore Plandalf Buy buttons, inline Checkouts and Deadline timers from htmx history.",
+  "author": "Plandalf",
+  "repository": "github:plandalf/htmx-ext-plandalf",
+  "license": "MIT",
+  "keywords": [
+    "htmx",
+    "htmx-ext",
+    "plandalf"
+  ],
+  "main": "htmx-ext-plandalf.js",
+  "files": [
+    "htmx-ext-plandalf.js",
+    "logo.png",
+    "CHANGELOG.md"
+  ],
+  "peerDependencies": {
+    "htmx.org": "^2.0.11"
+  },
+  "scripts": {
+    "test": "node --test test.cjs"
+  },
+  "devDependencies": {
+    "jsdom": "^26.1.0"
+  }
+}
